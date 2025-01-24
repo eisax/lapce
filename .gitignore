@@ -1,4 +1,3 @@
-.vscode
 .lapce
 .idea
 .fleet
@@ -10,3 +9,5 @@ vendor/
 
 .DS_Store
 *.patch
+config.bat
+node_modules
